@@ -17,7 +17,7 @@ Also you can improve shadowsocks security with using plugins. (I will explain la
 
 So how to setup with shit? Here we go:
 ## Setting Up Foreign Server
-Foreign server is piece of cake; Just use one of my scripts and install MTProto Proxy on your server.
+At first, use one of my scripts and install MTProto Proxy on your server.
 
 Then use [teddysun](https://github.com/teddysun/shadowsocks_install/tree/master)'s script to install Shadowsocks server on your foreign server. For sake of you I'm going to write a little about installing shadowsocks.
 
@@ -38,5 +38,25 @@ Now configure proxy with me:
 ### Plugins
 For plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they are working very well in my computer. [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
 
-Plugins makes your traffic look like HTTPS(Somehow) at the cost of speed
+Plugins makes your traffic look like HTTP or HTTPS(Somehow) at the cost of speed. 
 ## Setting Up Domestic Server 
+In domestic server you should use `ss-tunnel` to forward all of your traffic to your foreign server.
+
+At first install shadowsocks-libev on your system. You should either build that or use a repository to install that. [Read More](https://github.com/shadowsocks/shadowsocks-libev#installation)
+
+Then you should use `systemd` or `tmux` or `screen` to run the command below:
+```
+ss-tunnel -s 1.1.1.1 -p 443 -l 1080 -k PaSs -m chacha20-ietf-poly1305 -b 0.0.0.0 -L 1.1.1.1:8080
+```
+Where:
+* `1.1.1.1` is your foreign server IP
+* `443` is the port you choose when you installed shadowsocks
+* `1080` is the port that receives incoming packets
+* `PaSs` is the password of your shadowsocks server
+* `chacha20-ietf-poly1305` is the cipher you used 
+* `0.0.0.0` means all traffics from internet will be forwarded to your foreign server
+* `1.1.1.1:8080` is your MTProto server, `1.1.1.1` is your ip and `8080` is the port your mtproto is listening to.
+
+Now change your proxy share link by replacing ip address with your domestic server ip address and change port to `1080` (the port that receives incoming packets).
+
+Now all of your packets will be forwarded to your mtproto proxy server.
