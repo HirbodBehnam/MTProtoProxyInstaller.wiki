@@ -1,6 +1,6 @@
 **THIS TUTORIAL ONLY AND ONLY BYPASSES OUTGOING DPI AND WILL NOT MASK YOUR DOMESTIC SERVER IP**
 # Why this?
-So in Iran if you tunnel your proxy with `iptables` (plain route) your servers(Both) will be blocked. So if you obfuscated the routed traffic you will have higher chances to resist blocking. Here is a small diagram how it used to work and will work with Shadowsocks:
+So in Iran if you tunnel your proxy with `iptables` (plain route) your servers(Both) will be blocked. If you were to obfuscate the routed traffic, you would have a better chance against censorship. Here is a small diagaram to explain how it used to work and will work with Shadowsocks:
 
 Without Shadowsocks:
 ```
@@ -15,11 +15,11 @@ Client -(MTProto Traffic)-> Domestic Server -(Shadowsocks Obfuscated Traffic)-> 
 ```
 Also you can improve shadowsocks security with using plugins. (I will explain later)
 
-So how to setup with shit? Here we go:
+Here is how setting this up goes:
 ## Setting Up Foreign Server
 At first, use one of my scripts and install MTProto Proxy on your server.
 
-Then use [teddysun](https://github.com/teddysun/shadowsocks_install/tree/master)'s script to install Shadowsocks server on your foreign server. For sake of you I'm going to write a little about installing shadowsocks.
+Then use [teddysun](https://github.com/teddysun/shadowsocks_install/tree/master)'s script to install Shadowsocks server on your foreign server. To ease the trouble, here is a little guide for installing Shadowsocks.
 
 If your are using Ubuntu/Debian use this: 
 ```
@@ -30,16 +30,16 @@ If your are using Centos use this:
 ```
 wget https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh && bash shadowsocks-libev.sh
 ```
-Now configure proxy with me:
+Then configure the proxy like so:
 
 * Set password to whatever you want.
 * Better set the port to 443 or 80 especially if you want to configure a plugin later.
-* For ciphers, if you want fast speed use `chacha20`, for best security choose `aes-256-gcm` or `xchacha20-ietf-poly1305`. It might be a good idea to choose `chacha20` if you want to use a plugin later.
+* For ciphers, if you want fast speed use `chacha20`, for best security choose `aes-256-gcm` or `xchacha20-ietf-poly1305`. It is a good idea to choose `chacha20` if you want to use a plugin later.
 
 ### Plugins
-For plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they are working very well in my computer. [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
+As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
 
-Plugins makes your traffic look like HTTP or HTTPS(Somehow) at the cost of speed. 
+Plugins make your traffic similar to HTTP or HTTPS at the cost of speed.
 ## Setting Up Domestic Server 
 In domestic server you should use `ss-tunnel` to forward all of your traffic to your foreign server.
 
