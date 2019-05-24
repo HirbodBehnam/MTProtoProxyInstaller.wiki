@@ -37,7 +37,7 @@ Then configure the proxy like so:
 * For ciphers, if you want fast speed use `chacha20`, for best security choose `aes-256-gcm` or `xchacha20-ietf-poly1305`. It is a good idea to choose `chacha20` if you want to use a plugin later.
 
 ### Plugins
-As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
+As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. (Especially Cloak) [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
 
 Plugins make your traffic similar to HTTP or HTTPS at the cost of speed.
 ## Setting Up Domestic Server 
