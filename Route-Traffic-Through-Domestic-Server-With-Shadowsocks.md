@@ -40,6 +40,8 @@ Then configure the proxy like so:
 As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. (Especially Cloak) [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
 
 Plugins make your traffic similar to HTTP or HTTPS at the cost of speed.
+
+**UPDATE:** I've written a small script to install Shadowsocks-libev with Cloak on your server. [Here is the link](https://github.com/HirbodBehnam/Shadowsocks-Cloak-Installer)
 ## Setting Up Domestic Server 
 In domestic server you should use `ss-tunnel` to forward all of your traffic to your foreign server.
 
@@ -56,8 +58,8 @@ Where:
 * `PaSs` is the password of your shadowsocks server
 * `chacha20-ietf-poly1305` is the cipher you used 
 * `0.0.0.0` means all traffics from internet will be forwarded to your foreign server
-* `1.1.1.1:8080` is your MTProto server, `1.1.1.1` is your ip and `8080` is the port your mtproto is listening to.
+* `1.1.1.1:8080` is your MTProto server, `1.1.1.1` is your IP and `8080` is the port your mtproto is listening to.
 
-Now change your proxy share link by replacing ip address with your domestic server ip address and change port to `1080` (the port that receives incoming packets).
+Now change your proxy share link by replacing IP address with your domestic server IP address and change port to `1080` (the port that receives incoming packets).
 
 Now all of your packets will be forwarded to your mtproto proxy server.
