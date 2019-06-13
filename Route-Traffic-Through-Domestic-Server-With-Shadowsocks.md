@@ -1,12 +1,12 @@
 **THIS TUTORIAL ONLY AND ONLY BYPASSES OUTGOING DPI AND WILL NOT MASK YOUR DOMESTIC SERVER IP**
 # Why this?
-So in Iran if you tunnel your proxy with `iptables` (plain route) your servers(Both) will be blocked. If you were to obfuscate the routed traffic, you would have a better chance against censorship. Here is a small diagaram to explain how it used to work and will work with Shadowsocks:
+So in Iran if you tunnel your proxy with `iptables` (plain route) your servers(Both) will be blocked. If you were to obfuscate the routed traffic, you would have a better chance against censorship. Here is a small diagram to explain how it used to work and will work with Shadowsocks:
 
 Without Shadowsocks:
 ```
 Client -(MTProto Traffic)-> Domestic Server -(MTProto Traffic)-> Firewall (DPI and other stuff) -(MTProto Traffic)-> Foreign Server -> Telegram Servers
 ```
-As you can see, traffic passed through Firewall is MTProto packets and can be easily identifies even with random padding. 
+As you can see, traffic passed through Firewall is MTProto packets and can be easily identified even with random padding. 
 More info [here](https://github.com/TelegramMessenger/MTProxy/issues/290)
 
 What happens with shadowsocks?
@@ -19,13 +19,17 @@ Here is how setting this up goes:
 ## Setting Up Foreign Server
 At first, use one of my scripts and install MTProto Proxy on your server.
 
+**RECOMMENDED:** You can install shadowsocks with [Cloak](https://github.com/cbeuw/Cloak) plugin on your server to obfuscate your traffic as HTTPS traffic. Here is a [script] I have written to install Shadowsocks with Cloak.
+
+If you don't like plugins then continue reading.
+
 Then use [teddysun](https://github.com/teddysun/shadowsocks_install/tree/master)'s script to install Shadowsocks server on your foreign server. To ease the trouble, here is a little guide for installing Shadowsocks.
 
 If your are using Ubuntu/Debian use this: 
 ```
 wget https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev-debian.sh && bash shadowsocks-libev-debian.sh
 ```
-If your are using Centos use this: 
+If your are using Centos use this:
 
 ```
 wget https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocks-libev.sh && bash shadowsocks-libev.sh
@@ -37,7 +41,7 @@ Then configure the proxy like so:
 * For ciphers, if you want fast speed use `chacha20`, for best security choose `aes-256-gcm` or `xchacha20-ietf-poly1305`. It is a good idea to choose `chacha20` if you want to use a plugin later.
 
 ### Plugins (HIGHLY RECOMMENDED)
-As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. (Especially Cloak) [Simple obfs](https://github.com/shadowsocks/simple-obfs) is depricated and therefore should not be used. 
+As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. (Especially Cloak) [Simple obfs](https://github.com/shadowsocks/simple-obfs) is deprecated and therefore should not be used. 
 
 Plugins make your traffic similar to HTTP or HTTPS at the cost of speed.
 
