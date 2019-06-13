@@ -19,10 +19,6 @@ Here is how setting this up goes:
 ## Setting Up Foreign Server
 At first, use one of my scripts and install MTProto Proxy on your server.
 
-**RECOMMENDED:** You can install shadowsocks with [Cloak](https://github.com/cbeuw/Cloak) plugin on your server to obfuscate your traffic as HTTPS traffic. Here is a [script] I have written to install Shadowsocks with Cloak.
-
-If you don't like plugins then continue reading.
-
 Then use [teddysun](https://github.com/teddysun/shadowsocks_install/tree/master)'s script to install Shadowsocks server on your foreign server. To ease the trouble, here is a little guide for installing Shadowsocks.
 
 If your are using Ubuntu/Debian use this: 
@@ -40,7 +36,7 @@ Then configure the proxy like so:
 * Better set the port to 443 or 80 especially if you want to configure a plugin later.
 * For ciphers, if you want fast speed use `chacha20`, for best security choose `aes-256-gcm` or `xchacha20-ietf-poly1305`. It is a good idea to choose `chacha20` if you want to use a plugin later.
 
-### Plugins (HIGHLY RECOMMENDED)
+### Plugins
 As for plugins I have already tested [Cloak](https://github.com/cbeuw/Cloak) and [V2Ray](https://github.com/shadowsocks/v2ray-plugin) and they work quite well. (Especially Cloak) [Simple obfs](https://github.com/shadowsocks/simple-obfs) is deprecated and therefore should not be used. 
 
 Plugins make your traffic similar to HTTP or HTTPS at the cost of speed.
