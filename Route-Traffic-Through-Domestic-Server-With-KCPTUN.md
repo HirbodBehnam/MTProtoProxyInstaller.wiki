@@ -15,6 +15,7 @@ Then edit `~/.bashrc` and at the very last of it add this line:
 ```bash
 ulimit -n 65535
 ```
+_Restart the ssh connection after this_
 ### On Foreign Server
 1. Download the related kcptun executable from [here](https://github.com/xtaci/kcptun/releases).
 2. Extract it using `tar xf kcptun-linux-xxx.tar.gz`
