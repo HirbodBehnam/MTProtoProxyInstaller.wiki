@@ -36,4 +36,4 @@ _Restart the server after these changes._
 * `1234` here is the port of your proxy. (You can change this)
 * `4321` is the port you have chosen on foreign server.
 * `1.1.1.1` is your foreign server ip address.
-4. If your OS is Ubuntu run `ufw allow 1234/tcp`; If your system is Centos run `firewall-cmd --add-port=1234/tcp && firewall-cmd --permanent --add-port=1234/tcp` (Change `4321` if needed)
+4. If your OS is Ubuntu run `ufw allow 1234/tcp`; If your system is Centos run `firewall-cmd --add-port=1234/tcp && firewall-cmd --permanent --add-port=1234/tcp` (Change `1234` if needed)
