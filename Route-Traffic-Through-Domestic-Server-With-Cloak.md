@@ -1,6 +1,6 @@
 **THIS TUTORIAL ONLY AND ONLY BYPASSES OUTGOING DPI AND WILL NOT MASK YOUR DOMESTIC SERVER IP**
 
-*Cloak might suffer from poor performance when a lot of people are connected to it. But it completely masks your traffic to HTTPS*
+*Cloak might suffer from poor performance when a lot of people are connected to it. But it completely masks your traffic as HTTPS*
 # Why this?
 Basically everything is just like [routing with shadowsocks](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-Shadowsocks). But it uses [Cloak](https://github.com/cbeuw/Cloak) to route your traffic.
 ## Setting up Cloak on Foreign Server
