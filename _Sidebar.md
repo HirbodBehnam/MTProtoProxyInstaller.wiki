@@ -1,6 +1,7 @@
 * [Home](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki)
 * [Routing Traffic Through Domestic Server](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server)
   * [Shadowsocks](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-Shadowsocks)
+  * [SSH](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-SSH)
   * [Cloak](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-Cloak)
   * [KCPTUN](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-KCPTUN)
 * [Windows Installation](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Windows-Python-Proxy-Installation)
