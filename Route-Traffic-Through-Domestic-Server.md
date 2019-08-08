@@ -27,13 +27,21 @@ I don't know but here is a small cons and pros:
 **Cons**
 * Not designed for tunneling
 
+### SSH
+**Pros**:
+* Super easy to setup
+* Can setup SOCKS5 with it
+
+**Cons**:
+* Very slow speed with a lot of users
+
 ### Cloak
 **Pros**:
 * Very Fast (At least in my computer)
 * Just like normal HTTPS
 
 **Cons**
-* Nearly hard to setup
+* Hard to setup
 * Cannot handle a lot of connections
 ### KCPTUN
 **Pros**:
