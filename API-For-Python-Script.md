@@ -23,7 +23,7 @@ bash MTProtoProxyInstall.sh list
 ```json
 {
 	"ok":true,
-	"msg"{
+	"msg":{
 		"User1":"secret of the User1",
 		"User2" : "secret of the User2"
 	}
