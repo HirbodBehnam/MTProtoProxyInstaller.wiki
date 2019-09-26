@@ -1,4 +1,5 @@
 * [Home](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki)
+* [API Usage](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/API-For-Python-Script)
 * [Quota Management](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Quota-Management-For-Server)
 * [Routing Traffic Through Domestic Server](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server)
   * [Shadowsocks](https://github.com/HirbodBehnam/MTProtoProxyInstaller/wiki/Route-Traffic-Through-Domestic-Server-With-Shadowsocks)
