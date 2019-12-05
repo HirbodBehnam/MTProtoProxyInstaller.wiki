@@ -101,7 +101,7 @@ bash MTProtoProxyInstall.sh 6 user1
 ```
 If you want to declare a limit, pass the number of allowed users to the script. For example if you want to limit the `user2`, that only 3 people can connect to it, run the script like this:
 ```bash
-bash MTProtoProxyInstall.sh 7 user2 3
+bash MTProtoProxyInstall.sh 6 user2 3
 ```
 #### Sample result
 ```json
