@@ -67,7 +67,7 @@ If you do not pass the `<SECRET>` then the script will generate a random secret 
 	"ok":true,  
 	"msg":{  
 		"link":"tg://proxy?server=ip&port=Port&secret=TheSecretInFakeTLSFormat", 
-		"secret":"the secret" 
+		"secret":"8564ca0eb7e9f973c2f465972fe4aa4e" 
 	}  
 }
 ```
