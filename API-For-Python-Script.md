@@ -24,11 +24,12 @@ bash MTProtoProxyInstall.sh list
 {
 	"ok":true,
 	"msg":{
-		"User1":"secret of the User1",
-		"User2" : "secret of the User2"
+		"User1" : "69c6a98d57c08c4e89084bf5b2897090",
+		"User2" : "9cd7c782a297a4e8668e82e0b4ff4f6d"
 	}
 }
 ```
+Note that the this is the base secret, that does not include the `ee` for fake tls or `dd` or the mask address.
 #### Errors
 Script will return this result if no secrets exist:
 ```json
@@ -48,9 +49,10 @@ bash MTProtoProxyInstall.sh list user1
 ```json
 {  
 	"ok":true,  
-	"msg":"the base secret of user"  
+	"msg":"54ad29de7f1ba75d0338b21949b67a2c"  
 }
 ```
+Note that the this is the base secret, that does not include the `ee` for fake tls or `dd` or the mask address.
 #### Errors
 The script will return an error if the username does not exists, or there are no secrets at all.
 ### Add a user
